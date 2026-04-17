@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-drp-red: #711F24;
+  --color-drp-red-dark: #501216;
+  --color-drp-red-light: #9B2830;
+  --color-drp-cream: #F5EFEB;
+  --color-drp-black: #0F0F0F;
+}
+
+body {
+  background-color: var(--color-drp-cream);
+  color: var(--color-drp-black);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide scrollbar for clean aesthetic but keep functionality */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-drp-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-drp-red-light);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-drp-red);
+}
